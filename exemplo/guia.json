@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "title": "Request death certificates",
+      "category": "practical",
+      "done": true,
+      "effort": 2
+    },
+    {
+      "title": "Notify bank and subscriptions",
+      "category": "practical",
+      "done": false,
+      "effort": 3
+    },
+    {
+      "title": "Tell close friends",
+      "category": "people",
+      "done": true,
+      "effort": 1
+    },
+    {
+      "title": "Choose a support person",
+      "category": "people",
+      "done": false,
+      "effort": 1
+    },
+    {
+      "title": "Regular meals and water",
+      "category": "care",
+      "done": false,
+      "effort": 1
+    },
+    {
+      "title": "Short daily walk",
+      "category": "care",
+      "done": true,
+      "effort": 1
+    },
+    {
+      "title": "Keep one photo nearby",
+      "category": "memory",
+      "done": true,
+      "effort": 1
+    },
+    {
+      "title": "Write a letter, unsent",
+      "category": "memory",
+      "done": false,
+      "effort": 2
+    },
+    {
+      "title": "Plan the next month loosely",
+      "category": "future",
+      "done": false,
+      "effort": 2
+    }
+  ]
+}
