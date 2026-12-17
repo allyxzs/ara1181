@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310">
+<rect width="760" height="310" rx="24" fill="#06141f"/>
+<text x="32" y="48" font-family="sans-serif" font-size="24" font-weight="bold" fill="#eaf7ff">ARA 1181 — Grief Guide</text>
+<text x="32" y="93" font-family="sans-serif" font-size="15" fill="#eaf7ff">practical</text>
+<rect x="300" y="76" width="420" height="22" rx="11" fill="#7dd3fc"/>
+<text x="732" y="93" font-family="sans-serif" font-size="15" fill="#eaf7ff">50%</text>
+<text x="32" y="137" font-family="sans-serif" font-size="15" fill="#eaf7ff">people</text>
+<rect x="300" y="120" width="420" height="22" rx="11" fill="#7dd3fc"/>
+<text x="732" y="137" font-family="sans-serif" font-size="15" fill="#eaf7ff">50%</text>
+<text x="32" y="181" font-family="sans-serif" font-size="15" fill="#eaf7ff">care</text>
+<rect x="300" y="164" width="420" height="22" rx="11" fill="#7dd3fc"/>
+<text x="732" y="181" font-family="sans-serif" font-size="15" fill="#eaf7ff">50%</text>
+<text x="32" y="225" font-family="sans-serif" font-size="15" fill="#eaf7ff">memory</text>
+<rect x="300" y="208" width="420" height="22" rx="11" fill="#7dd3fc"/>
+<text x="732" y="225" font-family="sans-serif" font-size="15" fill="#eaf7ff">50%</text>
+<text x="32" y="269" font-family="sans-serif" font-size="15" fill="#eaf7ff">future</text>
+<rect x="300" y="252" width="0" height="22" rx="11" fill="#7dd3fc"/>
+<text x="312" y="269" font-family="sans-serif" font-size="15" fill="#eaf7ff">0%</text>
+</svg>
